@@ -1,0 +1,15 @@
+# Arquivos locais do MySQL Workbench
+*.mwb.bak
+*.autosave
+
+# Configurações pessoais de editores
+.vscode/
+.idea/
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
+
+# Nunca publique arquivos com senhas ou variáveis locais
+.env
+*.env
